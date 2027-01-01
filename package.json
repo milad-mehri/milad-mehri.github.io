@@ -18,7 +18,9 @@
     "predeploy": "npm run build",
     "deploy": "gh-pages -d build",
     "start": "react-scripts start",
+    "resume:build": "bash scripts/build-resume.sh",
     "build": "react-scripts build",
+    "postbuild": "node scripts/prerender.cjs",
     "test": "react-scripts test",
     "eject": "react-scripts eject"
   },
@@ -42,6 +44,7 @@
   },
   "devDependencies": {
     "gh-pages": "^6.1.1",
+    "jsdom": "16.7.0",
     "tailwindcss": "^3.4.6"
   }
 }

@@ -1,0 +1,425 @@
+%-------------------------
+% Resume in Latex
+% Author : Jake Gutierrez
+% Based off of: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+\ifdefined\XeTeXversion
+  % Keep word boundaries intact when PDF readers extract bold headings.
+  \usepackage{fontspec}
+  \setmainfont{lmroman10-regular.otf}[
+    BoldFont=lmroman10-bold.otf,
+    ItalicFont=lmroman10-italic.otf,
+    BoldItalicFont=lmroman10-bolditalic.otf,
+    SmallCapsFont=lmromancaps10-regular.otf,
+    Kerning=Off]
+\fi
+\usepackage{graphicx}
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[colorlinks=true, linkcolor=black, urlcolor=MidnightBlue]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\ifdefined\pdfglyphtounicode
+  \input{glyphtounicode}
+\fi
+
+
+%----------FONT OPTIONS----------
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+% \usepackage[sfdefault]{roboto}
+% \usepackage[sfdefault]{noto-sans}
+% \usepackage[default]{sourcesanspro}
+
+% serif
+% \usepackage{CormorantGaramond}
+% \usepackage{charter}
+
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+\setlength{\footskip}{28pt}
+\addtolength{\textheight}{-20pt}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+\newcommand{\projectssection}[1]{
+  \vspace{-8pt}\section*{\scshape\raggedright\large #1}
+  \vspace{-25pt}
+}
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\ifdefined\pdfgentounicode
+  \pdfgentounicode=1
+\fi
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+
+\newcommand{\resumeSubheading}[4]{
+  \item \textbf{#1}\hfill #2\\
+  \textit{#3}\hfill{\small #4}\vspace{-6pt}
+}
+
+\newcommand{\resumeLink}[2]{\href{#1}{\normalfont\small\sffamily #2}}
+\newcommand{\resumeProjectHeading}[4]{
+  \item \textbf{#1}\enspace #2 \enspace \textit{\small #3}\hfill{\small #4}\vspace{-5pt}
+}
+
+\newcommand{\resumeSubheadingTech}[6]{
+  \item \textbf{#3} --- #1\hfill{\small #5}\\
+  {\small\textit{#4}}\enspace #6\hfill{\small #2}\vspace{-5pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{%
+  \begin{itemize}[
+                  label=\raisebox{0.25ex}{\tiny$\bullet$},
+]}
+
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-8pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+%----------HEADING----------
+% \begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+%   \textbf{\href{http://sourabhbajaj.com/}{\Large Sourabh Bajaj}} & Email : \href{mailto:sourabh@sourabhbajaj.com}{sourabh@sourabhbajaj.com}\\
+%   \href{http://sourabhbajaj.com/}{http://www.sourabhbajaj.com} & Mobile : +1-123-456-7890 \\
+% \end{tabular*}
+
+\begin{center}
+    {\Huge\bfseries Milad Mehri}\\[3pt]
+    \small +1 (604) 445-9689 \enspace$|$\enspace
+    \href{mailto:memm.milad@gmail.com}{memm.milad@gmail.com}\\[2pt]
+    \href{https://milad-mehri.github.io/}{milad-mehri.github.io} \enspace$|$\enspace
+    \href{https://github.com/milad-mehri}{github.com/milad-mehri} \enspace$|$\enspace
+    \href{https://linkedin.com/in/milad-mehri1}{linkedin.com/in/milad-mehri1}
+    \vspace{-5pt}
+\end{center}
+
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {University of British Columbia}{Vancouver, BC}
+      {Bachelor of Science in Computer Science}{Expected May 2028}
+    % \resumeSubheading
+    %   {Blinn College}{Bryan, TX}
+    %   {Associate's in Liberal Arts}{Aug. 2014 -- May 2018}
+
+    \resumeItemListStart
+        % \resumeItem{Relevant Coursework: Software Construction (CPSC 210), Introduction to Computer Systems (CPSC 213), Basic Algorithms and Data Structures (CPSC 221), Introduction to Data Science (DSCI 100), Applied Machine Learning (CPSC 330)}
+        % Computation, Programs, and Programming (CPSC 110), Models of Computation (CPSC 121),
+        % \resumeItem{Activities: Competitive Programming (ACM ICPC), Neurotechnology Design Team (MINT), Visual Cognition Lab %, Basketball Intramurals;
+        % }
+      \resumeItem{Coursework: Algorithms and Data Structures, Computer Systems, Databases, Applied Machine Learning}
+      \resumeItem{Awards:
+\href{https://devpost.com/software/schedular}{\textit{MLH Power Up Hacks}} (Most Creative Use of Twilio),
+\href{https://devpost.com/software/waterbot-bkao8y}{\textit{Hackdemonium}} (Best Environmental Hack)}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+\resumeSubHeadingListStart
+
+\resumeSubheadingTech
+  {Software Development Engineer Intern}{Vancouver, BC}
+    {Amazon (Alexa)} {Java, AWS Lambda, DynamoDB, SQS, SNS, CloudWatch, IAM, AWS CDK}{May 2026 -- Aug 2026}
+    {\resumeLink{https://developer.amazon.com/en-US/alexa}{Developer site}}
+  \resumeItemListStart
+    \resumeItem{Owned the implementation of an Alexa feature from technical design through development, integration testing, and physical device validation.}
+    \resumeItem{Developed \textbf{Java} components coordinating distributed services, implementing DynamoDB-backed permission checks, input validation, and privacy-safe logging.}
+    \resumeItem{Authored technical design documents and evaluated architectural trade-offs with senior engineers through iterative design reviews.}
+    \resumeItem{Achieved \textbf{92\%+ line coverage} through unit and integration testing with JUnit and Mockito.}
+  \resumeItemListEnd
+
+  \resumeSubheadingTech
+    {Software Engineering Intern}{Vancouver, BC}
+    {Netverge Services}
+      {Next.js, Django REST, PostgreSQL, Redis, Docker}
+    {Apr 2025 -- Aug 2025}
+    {\resumeLink{https://netverge.com/}{Site}}
+
+    \resumeItemListStart
+    \resumeItem{Led development of an AI dashboard serving \textbf{300+ organizations}, including IT providers and their clients.}
+    \resumeItem{Automated device monitoring, ticket creation, and incident resolution, cutting manual tasks by \textbf{80\%}.}
+    \resumeItem{Reduced page load times by \textbf{40\%} by caching responses and combining redundant REST API calls.}
+    \resumeItem{Presented the platform to customers, partners, and investors at \textbf{Web Summit 2025}.}
+  \resumeItemListEnd
+
+
+
+%   \resumeSubheadingTech
+%     {Software Developer (Volunteer)}{Vancouver, BC}
+%     {UBC Visual Cognition Lab} {React, MongoDB, Tailwind}{Feb. 2025 -- Present}
+%     \resumeItemListStart
+%     \resumeItem{Revamped the Visual Cognition Lab's website to improve UI/UX, performance, and content accessibility; implemented new features such as an AI chatbot that discusses the lab's research.}
+%     \resumeItem{Collaborated in weekly developer meetings to plan features, review progress, and align technical decisions with research goals.}    \resumeItemListEnd
+
+%   \resumeSubheadingTech
+%     {Software Engineer (Volunteer)}{Vancouver, BC}
+%     {MINT Design Team} {React Native, Python, scikit-learn}{Jan. 2025 -- Present}
+%     \resumeItemListStart
+
+
+%       \resumeItem{Developing the \textbf{MindTap} app using React Native and iOS Switch Control, increasing accessibility for users with motor impairments by enabling \textbf{100\% hands-free control}.}
+
+% \resumeItem{Engineered an {EEG calibration system} that maps brain signals to specific user actions, providing detailed and comprehensive metrics to facilitate advanced neurotechnology research. }
+
+
+% \resumeItem { Implemented a {machine learning} pipeline utilizing supervised classifiers to extract accurate, real-time binary ON/OFF mental commands directly from EEG data. }
+
+
+      % \resumeItem{
+      % % Don't just say "Developing the {MindTap} app", actually describe what the app does "Developing an app that _____ in React Native with EEG-based..."
+      % Developing the {MindTap} app in {React Native} with EEG-based interaction and iOS Switch Control for accessibility.}
+
+      % \resumeItem{
+      % % After "maps brain signals to user actions", can you mention something like "reporting detailed and comprehensive metrics that enable neurotechnology researchers to... (or smt)
+      % Engineered an { EEG calibration system} that maps brain signals to user actions  for neurotechnology research.}
+
+
+      % \resumeItem{
+      % % bruh... what does "appling machine learning mean?
+      % % maybe describe the actual machine learning approach (and if it's good, move it to the first bullet point)
+      % Applying {machine learning} to extract real-time ON/OFF mental commands from EEG data.}
+    % \resumeItemListEnd
+
+
+\resumeSubheadingTech
+  {Software Developer (Volunteer)}{Vancouver, BC}
+    {UBC Visual Cognition Lab} {React, MongoDB, Tailwind}{Feb 2025 -- Jan 2026}
+    {\resumeLink{https://viscoglab.psych.ubc.ca/}{Site}}
+  \resumeItemListStart
+    \resumeItem{Rebuilt the lab's website for accessibility and developed an AI assistant to help visitors explore its research.}
+  \resumeItemListEnd
+
+\resumeSubheadingTech
+  {Software Engineer (Volunteer)}{Vancouver, BC}
+    {MINT Design Team} {React Native, Python, scikit-learn}{Jan 2025 -- Apr 2026}
+    {\resumeLink{https://ubcmint.github.io/}{Site}}
+  \resumeItemListStart
+    \resumeItem{Built a hands-free interface for users with motor impairments using EEG signals and iOS Switch Control.}
+    \resumeItem{Calibrated EEG signals and classified on/off commands in real time with Python and scikit-learn.}
+  \resumeItemListEnd
+
+
+%   \resumeSubheading
+%     {Software Engineer Fellow}{Remote}
+%     {\href{https://headstarter.co/}{Headstarter}}{July 2024 -- Sep. 2024}
+%     \resumeItemListStart
+%       \resumeItem{
+%       % Describe what SEO means
+%       Built tools to enhance Search Engine Optimization (SEO) and automate customer support processes.
+% }
+%       \resumeItem{
+%       % Maybe describe what MVC means
+%       Developed full-stack projects alongside industry mentors using Model-View-Controller (MVC) architecture for structured code.
+% }
+%     \resumeItemListEnd
+% \resumeSubHeadingListEnd
+
+
+\resumeSubHeadingListEnd
+
+% -----------Multiple Positions Heading-----------
+%    \resumeSubSubheading
+%     {Software Engineer I}{Oct 2014 - Sep 2016}
+%     \resumeItemListStart
+%        \resumeItem{Apache Beam}
+%          {Apache Beam is a unified model for defining both batch and streaming data-parallel processing pipelines}
+%     \resumeItemListEnd
+%    \resumeSubHeadingListEnd
+%-------------------------------------------
+
+    % \resumeSubheading
+    %   {Information Technology Support Specialist}{Sep. 2018 -- Present}
+    %   {Southwestern University}{Georgetown, TX}
+    %   \resumeItemListStart
+    %     \resumeItem{Communicate with managers to set up campus computers used on campus}
+    %     \resumeItem{Assess and troubleshoot computer problems brought by students, faculty and staff}
+    %     \resumeItem{Maintain upkeep of computers, classroom equipment, and 200 printers across campus}
+    % \resumeItemListEnd
+
+    % \resumeSubheading
+    %   {Artificial Intelligence Research Assistant}{May 2019 -- July 2019}
+    %   {Southwestern University}{Georgetown, TX}
+    %   \resumeItemListStart
+    %     \resumeItem{Explored methods to generate video game dungeons based off of \emph{The Legend of Zelda}}
+    %     \resumeItem{Developed a game in Java to test the generated dungeons}
+    %     \resumeItem{Contributed 50K+ lines of code to an established codebase via Git}
+    %     \resumeItem{Conducted  a human subject study to determine which video game dungeon generation technique is enjoyable}
+    %     \resumeItem{Wrote an 8-page paper and gave multiple presentations on-campus}
+    %     \resumeItem{Presented virtually to the World Conference on Computational Intelligence}
+    %   \resumeItemListEnd
+
+
+
+
+%-----------PROJECTS-----------
+
+% Revert temporary \titleformat definition
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+\section{Projects}
+  \resumeSubHeadingListStart
+    \resumeProjectHeading
+      {Silent Team Chess}
+      {\resumeLink{https://silent-team-chess.netlify.app}{Live}\;\textperiodcentered\;\resumeLink{https://github.com/milad-mehri/silent-team-chess}{GitHub}}
+      {React, Node.js, Socket.IO, Stockfish, OpenAI}{Dec 2026}
+      \resumeItemListStart
+        \resumeItem{Built a multiplayer chess game where teammates and AI agents share a clock and control different pieces.}
+        \resumeItem{Prevented race conditions by validating turn numbers on the server and cancelling stale AI requests.}
+        \resumeItem{Covered concurrent moves, timeouts, and API failures in a suite of \textbf{36 automated tests}.}
+      \resumeItemListEnd
+
+    \resumeProjectHeading
+      {Pinpoint}
+      {\resumeLink{https://milad-mehri.github.io/\#/projects/pinpoint}{Overview}}
+      {Next.js, Node.js, Tailwind CSS, Supabase}{Nov 2025}
+      \resumeItemListStart
+        \resumeItem{Built a daily category guessing game that reached over \textbf{1 million visitors} across \textbf{168 countries}.}
+      \resumeItemListEnd
+
+    \resumeProjectHeading
+      {ThenStep}
+      {\resumeLink{https://www.youtube.com/watch?v=mIPAovu09cM}{Demo}\;\textperiodcentered\;\resumeLink{https://github.com/milad-mehri/thenstep}{GitHub}}
+      {Next.js, Bun, OpenStreetMap, Google Maps API, Puppeteer}{Jan 2025}
+      \resumeItemListStart
+        \resumeItem{Combined OpenStreetMap and local data scraped with Puppeteer to support natural language route searches.}
+      \resumeItemListEnd
+
+    \resumeProjectHeading
+      {Bongo, Discord Bot}
+      {\resumeLink{https://github.com/milad-mehri/bongo}{GitHub}}
+      {Discord.js, Node.js, MongoDB}{Oct 2023}
+      \resumeItemListStart
+        \resumeItem{Deployed and scaled a Discord game with in-game transactions to \textbf{200,000+ monthly active users}.}
+      \resumeItemListEnd
+
+      % \resumeProjectHeading
+      %     {UBC Talks}
+      %     {https://ubc-talks-264ncfoefq-uw.a.run.app/home}
+      %     {Typescript, Next.js, Supabase, Google, Tailwind CSS}{May 2024 - July 2024}
+      %     \resumeItemListStart
+      %       \resumeItem{Reddit-esque web application for student discussion about UBC courses, built with Next.js and Supabase.}
+      %       % \resumeItem{Authorization using OAuth2.0 flow with Google account.}
+      %       \resumeItem{Allows users to log in, pin course channels, make posts, and upvote/downvote posts.}
+      %     \resumeItemListEnd
+
+%       \resumeProjectHeading
+%           {SEO Snap}
+%           {https://seo-snap.vercel.app/}
+%           {Next.js, Node.js, Tailwind CSS, Web Scraping}{July 2024 }
+%           \resumeItemListStart
+% \resumeItem{Built and deployed a web app using web scraping to optimize search engine visibility.}
+% \resumeItem{Developed feedback tools that helped \textbf{100+ users} improve website performance in the first month.}
+%           \resumeItemListEnd
+
+      % \resumeProjectHeading
+      %     {NBA Career Length Predictor}
+      %     {https://milad-mehri.github.io/nba-career-length-predictor/}
+      %     {Scikit-learn, HTML, CSS, JS}{Jan 2021 - Oct 2023}
+      %     \resumeItemListStart
+      %       \resumeItem{Trained a machine learning model to estimate the career lengths of NBA players based on various statistics and trends.}
+      %       \resumeItem{Achieved high predictive accuracy (MSE $\approx$ 1.38) and presented results through a user-friendly website.}
+      %     \resumeItemListEnd
+
+
+
+      % \resumeProjectHeading
+      %     {Schedular, Power Up Hacks Hackathon Winner}
+      %     {https://devpost.com/software/schedular}
+      %     {Node.js, EJS, CSS, HTML, Express.js, Twilio, bcrypt, MongoDB}{Jan 2021 - Oct 2023}
+      %     \resumeItemListStart
+      %       \resumeItem{Constructed a user-friendly web application that allows employers and applicants to efficiently schedule interviews.}
+      %       \resumeItem{Integrated MongoDB to store information, bcrypt for login, and Twilio to send reminders.}
+      %     \resumeItemListEnd
+
+      % \resumeProjectHeading
+      %     {Shift, Chat Room}
+      %     {http://github.com/milad-mehri/shift}
+      %     {EJS, CSS, HTML, JS, Express.js, Node.js, MongoDB, Socket.io}{Jan 2021 - Oct 2023}
+      %     \resumeItemListStart
+      %       \resumeItem{Developed a temporary chat room web application where users enter a unique 10-digit code to join a live chat room that can host an unlimited number of users, with all data cleared after 24 hours.}
+      %       \resumeItem{Implemented Socket.io for real-time communication among users and MongoDB for data storage.}
+      %     \resumeItemListEnd
+
+
+
+    \resumeSubHeadingListEnd
+
+
+
+% Restore original \titleformat for subsequent sections
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+%
+%-----------PROGRAMMING SKILLS-----------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Languages}{: Java, Python, TypeScript, JavaScript, SQL, C++, C, Swift, HTML, CSS} \\
+     \textbf{Frameworks \& Libraries}{: React, React Native, Next.js, Node.js, Express.js, Django, Flask, scikit-learn} \\
+     \textbf{Tools \& Databases}{: AWS Lambda, DynamoDB, Docker, Git, GitHub, CI/CD, PostgreSQL, MongoDB, Redis} \\
+     \textbf{Testing}{: JUnit, Mockito, Node.js test runner, unit and integration testing} \\
+     \textbf{AI Coding Tools}{: Claude, Kiro, OpenAI Codex, Cursor}
+    }}
+ \end{itemize}
+
+
+%-------------
+
+
+%-------------------------------------------
+\end{document}
